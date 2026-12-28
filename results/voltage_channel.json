@@ -1,0 +1,184 @@
+{
+  "divider": {
+    "ratio": 0.024975024975024976,
+    "one_over_ratio": 40.04,
+    "thevenin_ohm": 9750.24975024975,
+    "current_mA": 0.24975024975024976,
+    "power_total_mW": 24.975024975024976,
+    "v_per_top_resistor": 24.375624375624376,
+    "p_per_top_resistor_mW": 6.087818275630463,
+    "fuse_A": 0.062
+  },
+  "filter_sections": {
+    "tap_pole_kHz": 379.608506564495,
+    "stage_a": {
+      "gain": 1.8237704918032787,
+      "f0_kHz": 1015.9199600781807,
+      "Q": 4.562312403737855
+    },
+    "stage_b": {
+      "gain": 1.0,
+      "f0_kHz": 655.398863929484,
+      "Q": 1.1229601791847124
+    },
+    "drive_rc_MHz": 6.624831131031275,
+    "drive_tau_ns": 24.023999999999997,
+    "order": 5
+  },
+  "frequency_response": {
+    "f3dB_kHz": 1043.2889345678277,
+    "ripple_max_dB": 0.0,
+    "ripple_min_dB": -1.372871506685776,
+    "att_1MHz_dB": -1.439296578179352,
+    "att_1p5MHz_dB": -27.62154752188475,
+    "att_2MHz_dB": -43.07290758961102,
+    "group_delay_dc_ns": 693.8697713817996,
+    "group_delay_peak_ns": 1703.2563801494582
+  },
+  "chebyshev_check": {
+    "prototype": "5th-order Chebyshev type I, 0.5 dB ripple",
+    "sections": [
+      {
+        "ideal_f0_kHz": 361.4368060818478,
+        "ideal_Q": 0.5,
+        "design_f0_kHz": 379.60850656449526,
+        "design_Q": 0.5,
+        "f0_error_pct": 5.027628668933182
+      },
+      {
+        "ideal_f0_kHz": 688.8007609616068,
+        "ideal_Q": 1.1778055654206503,
+        "design_f0_kHz": 655.398863929485,
+        "design_Q": 1.1229601791847104,
+        "f0_error_pct": -4.849282829695301
+      },
+      {
+        "ideal_f0_kHz": 1015.2549582302013,
+        "ideal_Q": 4.54496332974823,
+        "design_f0_kHz": 1015.9199600781795,
+        "design_Q": 4.5623124037378595,
+        "f0_error_pct": 0.06550097023287904
+      }
+    ],
+    "extra_pole": "33 ohm / 728 pF ADC drive RC at 6.6 MHz, 6x above the corner"
+  },
+  "step_response": {
+    "rise_10_90_ns": 462.00000000000006,
+    "overshoot_pct": 12.550101960477122,
+    "settle_0p1pct_us": 7.63,
+    "settle_samples_at_2MSPS": 15.26
+  },
+  "scaling": {
+    "total_gain_after_divider": 1.8237704918032787,
+    "mV_at_adc_per_bus_V": 45.54871358150047,
+    "adc_diff_at_0V": -2.2797131147540983,
+    "adc_diff_at_100V": 2.2751582433959485,
+    "lsb_at_adc_uV": 76.2939453125,
+    "lsb_bus_mV": 1.674996708216292,
+    "full_scale_bus_V": 104.93629213483146,
+    "headroom_pct": 4.936292134831466,
+    "pins_at_0V": [
+      0.11014344262295084,
+      2.3898565573770494
+    ],
+    "pins_at_100V": [
+      2.387579121697974,
+      0.11242087830202574
+    ],
+    "bus_V_at_pin_limit_2p6": 109.32719550561796,
+    "bus_V_at_pin_abs_max_2p8": 118.10900224719101
+  },
+  "settling": {
+    "kickback_LSB": 1581.2975871313672,
+    "tau_needed_half_lsb": 8.059148227211473,
+    "table": [
+      {
+        "rate_MSPS": 1.0,
+        "t_acq_ns": 810.0,
+        "n_tau": 33.71628371628372,
+        "residual_LSB": 3.599296631724481e-12,
+        "settles": true
+      },
+      {
+        "rate_MSPS": 2.0,
+        "t_acq_ns": 310.0,
+        "n_tau": 12.903762903762905,
+        "residual_LSB": 0.0039353248083101415,
+        "settles": true
+      },
+      {
+        "rate_MSPS": 2.5,
+        "t_acq_ns": 209.99999999999997,
+        "n_tau": 8.741258741258742,
+        "residual_LSB": 0.25277444879879424,
+        "settles": true
+      },
+      {
+        "rate_MSPS": 3.0,
+        "t_acq_ns": 143.33333333333334,
+        "n_tau": 5.966255966255967,
+        "residual_LSB": 4.054166348623579,
+        "settles": false
+      },
+      {
+        "rate_MSPS": 4.0,
+        "t_acq_ns": 59.99999999999998,
+        "n_tau": 2.497502497502497,
+        "residual_LSB": 130.12539326617787,
+        "settles": false
+      }
+    ],
+    "max_rate_that_settles_MSPS": 2.5
+  },
+  "error_budget": {
+    "gain_terms_pct": {
+      "divider_ratio": 0.19500499500499502,
+      "stage_A_ratio": 0.2,
+      "stage_B_ratio": 0.2,
+      "adc_gain": 0.015,
+      "adc_reference": 0.08
+    },
+    "offset_terms_mV": {
+      "vcm_divider": 50.04999999999999,
+      "ada4807_x2": 10.009999999999998,
+      "ada4940_A": 24.79780674157303,
+      "ada4940_B": 17.563613483146067,
+      "adc_offset": 10.97725842696629
+    },
+    "uncal_gain_worst_pct": 0.690004995004995,
+    "uncal_gain_rss_pct": 0.3530608277292996,
+    "uncal_offset_worst_mV": 113.39867865168537,
+    "uncal_offset_rss_mV": 60.40790130728063,
+    "cal_gain_pct": 0.02,
+    "cal_offset_mV": 3.3499934164325835,
+    "cal_at_100V_mV": 23.349993416432582,
+    "drift_gain_pct": 0.16975124875124875,
+    "drift_offset_mV": 16.746302606741573,
+    "after_cal_plus_10K_gain_pct": 0.18975124875124874,
+    "after_cal_plus_10K_offset_mV": 20.09629602317416
+  },
+  "monte_carlo_uncalibrated": {
+    "trials": 200000,
+    "distribution": "uniform within tolerance",
+    "results": {
+      "10V": {
+        "mean_mV": -0.06582827973006411,
+        "std_mV": 61.99150393388797,
+        "p99_7_abs_mV": 175.0213743507865,
+        "max_abs_mV": 248.71471021071477
+      },
+      "50V": {
+        "mean_mV": 0.10480798034593945,
+        "std_mV": 56.13044113362864,
+        "p99_7_abs_mV": 156.9294208913774,
+        "max_abs_mV": 221.0287339494812
+      },
+      "100V": {
+        "mean_mV": 0.3181033054409239,
+        "std_mV": 105.15431863986872,
+        "p99_7_abs_mV": 297.0367336305037,
+        "max_abs_mV": 416.0790320283212
+      }
+    }
+  }
+}
