@@ -2,7 +2,7 @@
 
 Design calculations for the **0–100 V bus voltage-sensing channel** of xTerra DAQ V1, an isolated data-acquisition board built for **Inter IIT Tech Meet 2026, IIT Guwahati**.
 
-> **Status:** design stage. The board has not been built, so every figure here is a calculated or simulated value, not a measurement.
+
 
 ---
 
@@ -23,7 +23,7 @@ DAQ V1 is a USB-powered data-acquisition board for the xTerra robot. Its main jo
  BUS+ ──► fuse ──► divider ──► buffer ──► MFB A ──► MFB B ──► RC ──► AD7380 AINB ┐
                                                                                   ├─► isolators ─► RP2354A ─► STM32H723 ─► USB ─► laptop
  Shunt ──► INA851 ──────────────────────────────────────────────► AD7380 AINA ────┘
-           (current channel, not covered in this repo)
+           
 ```
 
 ## My part: the voltage-sensing channel
@@ -122,7 +122,7 @@ pip install -r requirements.txt
 python calc/voltage_channel.py
 ```
 
-Component values and datasheet limits are in `calc/params.py`. Values marked **ASSUMPTION** there should be replaced with measured values once hardware exists.
+Component values and datasheet limits are in `calc/params.py`. 
 
 ## Repository layout
 
